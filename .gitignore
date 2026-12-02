@@ -1,5 +1,6 @@
 # Ignore all data files
 data/
+cleaned_data/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
