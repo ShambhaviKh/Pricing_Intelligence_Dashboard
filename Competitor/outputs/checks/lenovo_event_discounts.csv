@@ -1,0 +1,41 @@
+country,segment,product_type,event,n,discount,segment_discount,used
+US,Enterprise,Desktop,Black Friday week,103,0.02223701731025307,0.033823760818253334,0.0222
+US,Enterprise,Desktop,Christmas week,91,0.0006825938566552558,0.0,0.0007
+US,Enterprise,Desktop,Cyber Monday week,108,0.09179222583021196,0.0369774667511934,0.0918
+US,Enterprise,Desktop,New Year week,95,0.0,0.0,0.0
+US,Enterprise,Notebook,Black Friday week,250,0.0409545797415391,0.033823760818253334,0.041
+US,Enterprise,Notebook,Christmas week,207,0.0,0.0,0.0
+US,Enterprise,Notebook,Cyber Monday week,238,0.03999999999999998,0.0369774667511934,0.04
+US,Enterprise,Notebook,New Year week,207,0.0,0.0,0.0
+US,Enterprise,Workstations,Black Friday week,222,0.029315552626344665,0.033823760818253334,0.0293
+US,Enterprise,Workstations,Christmas week,198,0.0,0.0,0.0
+US,Enterprise,Workstations,Cyber Monday week,213,0.017199205014523766,0.0369774667511934,0.0172
+US,Enterprise,Workstations,New Year week,198,0.0,0.0,0.0
+US,Personal,Desktop,Black Friday week,82,0.04866343889609165,0.05217757439099391,0.0487
+US,Personal,Desktop,Christmas week,61,0.0,0.0,0.0
+US,Personal,Desktop,Cyber Monday week,81,0.040883503072493554,0.03645810573364605,0.0409
+US,Personal,Desktop,New Year week,55,0.0,0.0,0.0
+US,Personal,Notebook,Black Friday week,219,0.052887038202946934,0.05217757439099391,0.0529
+US,Personal,Notebook,Christmas week,210,0.0,0.0,0.0
+US,Personal,Notebook,Cyber Monday week,207,0.035807963684807875,0.03645810573364605,0.0358
+US,Personal,Notebook,New Year week,192,0.0,0.0,0.0
+CA,Enterprise,Desktop,Black Friday week,61,0.061951501154734356,0.041818669527897034,0.062
+CA,Enterprise,Desktop,Christmas week,49,0.01645633518425038,0.0,0.0165
+CA,Enterprise,Desktop,Cyber Monday week,53,0.07458363504706733,0.049820006371455894,0.0746
+CA,Enterprise,Desktop,New Year week,36,0.0,0.0,0.0
+CA,Enterprise,Notebook,Black Friday week,191,0.04033791192748648,0.041818669527897034,0.0403
+CA,Enterprise,Notebook,Christmas week,149,0.0,0.0,0.0
+CA,Enterprise,Notebook,Cyber Monday week,173,0.046020868371949075,0.049820006371455894,0.046
+CA,Enterprise,Notebook,New Year week,121,0.0,0.0,0.0
+CA,Enterprise,Workstations,Black Friday week,141,0.041818669527897034,0.041818669527897034,0.0418
+CA,Enterprise,Workstations,Christmas week,96,0.0,0.0,0.0
+CA,Enterprise,Workstations,Cyber Monday week,123,0.03252484730539318,0.049820006371455894,0.0325
+CA,Enterprise,Workstations,New Year week,91,0.0,0.0,0.0
+CA,Personal,Desktop,Black Friday week,46,0.03936874676885721,0.040404493877596814,0.0394
+CA,Personal,Desktop,Christmas week,41,0.002694174080806744,0.0005675420435145573,0.0027
+CA,Personal,Desktop,Cyber Monday week,44,0.04069891259368624,0.04314530735816818,0.0407
+CA,Personal,Desktop,New Year week,27,0.0,0.0,0.0
+CA,Personal,Notebook,Black Friday week,157,0.0419166696607145,0.040404493877596814,0.0419
+CA,Personal,Notebook,Christmas week,147,0.0,0.0005675420435145573,0.0
+CA,Personal,Notebook,Cyber Monday week,136,0.04314530735816818,0.04314530735816818,0.0431
+CA,Personal,Notebook,New Year week,103,0.0,0.0,0.0

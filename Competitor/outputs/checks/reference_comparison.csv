@@ -1,0 +1,29 @@
+country,segment,product_type,what,real,synthetic
+US,Personal,Notebook,Black Friday discount,0.353,
+US,Enterprise,Desktop,Black Friday discount,0.151,
+US,Enterprise,Workstations,Black Friday discount,0.089,
+US,Enterprise,Desktop,synthetic Black Friday discount,,0.022
+US,Enterprise,Desktop,synthetic / reference-model price (median),,0.994
+US,Enterprise,Notebook,synthetic Black Friday discount,,0.041
+US,Enterprise,Notebook,synthetic / reference-model price (median),,0.989
+US,Enterprise,Workstations,synthetic Black Friday discount,,0.029
+US,Enterprise,Workstations,synthetic / reference-model price (median),,0.997
+US,Personal,Desktop,synthetic Black Friday discount,,0.049
+US,Personal,Desktop,synthetic / reference-model price (median),,0.985
+US,Personal,Notebook,synthetic Black Friday discount,,0.053
+US,Personal,Notebook,synthetic / reference-model price (median),,0.989
+CA,Enterprise,Workstations,Black Friday discount,0.153,
+CA,Enterprise,Desktop,Other Holiday Sale discount,0.228,
+CA,Enterprise,Desktop,Back to School discount,0.223,
+CA,Enterprise,Desktop,Cyber Monday discount,0.222,
+CA,Personal,Desktop,Other Holiday Sale discount,0.0,
+CA,Enterprise,Desktop,synthetic Black Friday discount,,0.062
+CA,Enterprise,Desktop,synthetic / reference-model price (median),,0.995
+CA,Enterprise,Notebook,synthetic Black Friday discount,,0.04
+CA,Enterprise,Notebook,synthetic / reference-model price (median),,0.996
+CA,Enterprise,Workstations,synthetic Black Friday discount,,0.042
+CA,Enterprise,Workstations,synthetic / reference-model price (median),,0.981
+CA,Personal,Desktop,synthetic Black Friday discount,,0.039
+CA,Personal,Desktop,synthetic / reference-model price (median),,0.978
+CA,Personal,Notebook,synthetic Black Friday discount,,0.042
+CA,Personal,Notebook,synthetic / reference-model price (median),,0.999
